@@ -27,9 +27,13 @@ export default function Page() {
         excuse: excuse,
       }),
     });
-
     const data = await res.json();
-    console.log(data);
+
+    if (data.success) {
+      alert("저장 완료!");
+    } else {
+      alert("저장 실패:\n" + (data.details?.join("\n") || data.error));
+    }
   };
 
   return (
