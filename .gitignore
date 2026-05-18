@@ -40,10 +40,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# google credentials
 credentials.json
 *.json
 .env
 token.json
 service-account.json
 *.key
+.env.local
