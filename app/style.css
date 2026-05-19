@@ -84,8 +84,8 @@ main {
 .labelCase {
   width: 100%;
   height: 100%;
-  border-radius: 5px;
-  overflow: hidden;
+  border-radius: 2px;
+  /* overflow: hidden; */
 }
 
 .labelCase input {
@@ -94,6 +94,18 @@ main {
   cursor: pointer;
   font-size: 0.875rem;
   font-weight: bold;
+}
+
+.labelCase input:nth-child(1) {
+  border-radius: 10px 0 0 10px;
+}
+
+.labelCase input:nth-child(2) {
+  border-radius: 0px 10px 10px 0px;
+}
+
+.labelCase input:hover {
+  box-shadow: inset 0 0 0 3px #baf1ff;
 }
 
 .posRel {
